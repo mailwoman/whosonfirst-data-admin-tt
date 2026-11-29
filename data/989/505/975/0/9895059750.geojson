@@ -9,6 +9,18 @@
     "geom:bbox":"-61.01063,10.29044,-61.01063,10.29044",
     "geom:latitude":10.29044,
     "geom:longitude":-61.01063,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Mayaro",
+    "gn:country_code":"TT",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13416624,
+    "gn:latitude":10.29044,
+    "gn:longitude":-61.01063,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mayaro",
+    "gn:timezone":"America/Port_of_Spain",
     "iso:country":"TT",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85679051 (Rio Claro-Mayaro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13416624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13416624"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059750,
-    "wof:lastmodified":1795735275,
+    "wof:lastmodified":1795933196,
     "wof:name":"Mayaro",
     "wof:parent_id":85679051,
     "wof:placetype":"locality",
